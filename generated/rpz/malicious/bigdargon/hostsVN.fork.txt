@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026120622 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122209 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: HostsVN Malware Blocklist
-; Entries: 18,628 domains
+; Entries: 18,645 domains
 ; Source: https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts | https://bigdargon.github.io/hostsVN/
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 6, 2026 at 10:13 PM UTC | 2026-12-06T22:13:50.456Z
+; Last updated: December 22, 2026 at 9:45 AM UTC | 2026-12-22T09:45:19.360Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -2814,6 +2814,8 @@ mediation.adnxs.com CNAME .
 *.mediation.adnxs.com CNAME .
 mobile.anycast.adnxs.com CNAME .
 *.mobile.anycast.adnxs.com CNAME .
+msft-ssp.adnxs.com CNAME .
+*.msft-ssp.adnxs.com CNAME .
 p.adnxs.com CNAME .
 *.p.adnxs.com CNAME .
 prebid.adnxs.com CNAME .
@@ -4006,34 +4008,12 @@ update.postimp-ofw.fyber.com CNAME .
 *.update.postimp-ofw.fyber.com CNAME .
 video.fyber.com CNAME .
 *.video.fyber.com CNAME .
-as.cdn5.onthe.io CNAME .
-*.as.cdn5.onthe.io CNAME .
 cdn.onthe.io CNAME .
 *.cdn.onthe.io CNAME .
-cdn5.onthe.io CNAME .
-*.cdn5.onthe.io CNAME .
-do.onthe.io CNAME .
-*.do.onthe.io CNAME .
-eu.cdn5.onthe.io CNAME .
-*.eu.cdn5.onthe.io CNAME .
-fb.onthe.io CNAME .
-*.fb.onthe.io CNAME .
 i.onthe.io CNAME .
 *.i.onthe.io CNAME .
-na.cdn5.onthe.io CNAME .
-*.na.cdn5.onthe.io CNAME .
-onthe.io CNAME .
-*.onthe.io CNAME .
-ru.cdn5.onthe.io CNAME .
-*.ru.cdn5.onthe.io CNAME .
-tapi.onthe.io CNAME .
-*.tapi.onthe.io CNAME .
 tt.onthe.io CNAME .
 *.tt.onthe.io CNAME .
-ttt.onthe.io CNAME .
-*.ttt.onthe.io CNAME .
-ws.onthe.io CNAME .
-*.ws.onthe.io CNAME .
 avd.innity.net CNAME .
 *.avd.innity.net CNAME .
 cdn.innity.net CNAME .
@@ -12368,8 +12348,14 @@ bidvertiser.com CNAME .
 *.bidvertiser.com CNAME .
 secure.bidvertiser.com CNAME .
 *.secure.bidvertiser.com CNAME .
+adexchange.connatix.com CNAME .
+*.adexchange.connatix.com CNAME .
+adserver.connatix.com CNAME .
+*.adserver.connatix.com CNAME .
 assets.connatix.com CNAME .
 *.assets.connatix.com CNAME .
+cdm.connatix.com CNAME .
+*.cdm.connatix.com CNAME .
 ck.connatix.com CNAME .
 *.ck.connatix.com CNAME .
 cks.connatix.com CNAME .
@@ -12380,6 +12366,8 @@ lit.connatix.com CNAME .
 *.lit.connatix.com CNAME .
 pl.connatix.com CNAME .
 *.pl.connatix.com CNAME .
+prebid-server.connatix.com CNAME .
+*.prebid-server.connatix.com CNAME .
 16x9.myfastcdn.com CNAME .
 *.16x9.myfastcdn.com CNAME .
 1x1.myfastcdn.com CNAME .
@@ -18328,6 +18316,10 @@ cdn18685953.ahacdn.me CNAME .
 *.cdn18685953.ahacdn.me CNAME .
 cdn19641441.ahacdn.me CNAME .
 *.cdn19641441.ahacdn.me CNAME .
+cdn22904910.ahacdn.me CNAME .
+*.cdn22904910.ahacdn.me CNAME .
+cdn26121759.ahacdn.me CNAME .
+*.cdn26121759.ahacdn.me CNAME .
 cdn28786515.ahacdn.me CNAME .
 *.cdn28786515.ahacdn.me CNAME .
 cdn38871181.ahacdn.me CNAME .
@@ -18342,10 +18334,14 @@ cdn45892007.ahacdn.me CNAME .
 *.cdn45892007.ahacdn.me CNAME .
 cdn46501877.ahacdn.me CNAME .
 *.cdn46501877.ahacdn.me CNAME .
+cdn54405831.ahacdn.me CNAME .
+*.cdn54405831.ahacdn.me CNAME .
 cdn61962044.ahacdn.me CNAME .
 *.cdn61962044.ahacdn.me CNAME .
 cdn62004373.ahacdn.me CNAME .
 *.cdn62004373.ahacdn.me CNAME .
+cdn62542989.ahacdn.me CNAME .
+*.cdn62542989.ahacdn.me CNAME .
 cdn65182383.ahacdn.me CNAME .
 *.cdn65182383.ahacdn.me CNAME .
 cdn72891311.ahacdn.me CNAME .
@@ -20406,14 +20402,18 @@ deviatetracking.com CNAME .
 *.deviatetracking.com CNAME .
 v7.deviatetracking.com CNAME .
 *.v7.deviatetracking.com CNAME .
-events.gfe.nvidia.com CNAME .
-*.events.gfe.nvidia.com CNAME .
 gx-target-experiments-frontend-api.gx.nvidia.com CNAME .
 *.gx-target-experiments-frontend-api.gx.nvidia.com CNAME .
 prod.otel.kaizen.nvidia.com CNAME .
 *.prod.otel.kaizen.nvidia.com CNAME .
+events.gfe.nvidia.com CNAME .
+*.events.gfe.nvidia.com CNAME .
 telemetry.gfe.nvidia.com CNAME .
 *.telemetry.gfe.nvidia.com CNAME .
+telemetry.data.nvidia.com CNAME .
+*.telemetry.data.nvidia.com CNAME .
+events.telemetry.data.nvidia.com CNAME .
+*.events.telemetry.data.nvidia.com CNAME .
 promo.psvgamestudio.com CNAME .
 *.promo.psvgamestudio.com CNAME .
 psvpromo.psvgamestudio.com CNAME .
@@ -21184,6 +21184,14 @@ cdn.pbxai.com CNAME .
 *.cdn.pbxai.com CNAME .
 floor.pbxai.com CNAME .
 *.floor.pbxai.com CNAME .
+events.split.io CNAME .
+*.events.split.io CNAME .
+telemetry.split.io CNAME .
+*.telemetry.split.io CNAME .
+p7cloud.net CNAME .
+*.p7cloud.net CNAME .
+silo66.p7cloud.net CNAME .
+*.silo66.p7cloud.net CNAME .
 adtimaserver.vn CNAME .
 *.adtimaserver.vn CNAME .
 api.adtimaserver.vn CNAME .
@@ -26920,6 +26928,8 @@ bfwzpynoz.com CNAME .
 *.bfwzpynoz.com CNAME .
 bg4nxu2u5t.com CNAME .
 *.bg4nxu2u5t.com CNAME .
+bgtwknxqlpp.com CNAME .
+*.bgtwknxqlpp.com CNAME .
 bharalhallahs.com CNAME .
 *.bharalhallahs.com CNAME .
 bhcumsc.com CNAME .
@@ -27156,6 +27166,8 @@ browsecoherentunrefined.com CNAME .
 *.browsecoherentunrefined.com CNAME .
 browser-update.org CNAME .
 *.browser-update.org CNAME .
+brtggxecmgxexa.com CNAME .
+*.brtggxecmgxexa.com CNAME .
 bruisebaseball.com CNAME .
 *.bruisebaseball.com CNAME .
 brutishlylifevoicing.com CNAME .
@@ -27716,6 +27728,8 @@ concertads-configs.vox-cdn.com CNAME .
 *.concertads-configs.vox-cdn.com CNAME .
 config.safedk.com CNAME .
 *.config.safedk.com CNAME .
+conjecturalair-shiponce.com CNAME .
+*.conjecturalair-shiponce.com CNAME .
 conjunctionrepresentativepowerless.com CNAME .
 *.conjunctionrepresentativepowerless.com CNAME .
 connection1safety.com CNAME .
@@ -28052,6 +28066,8 @@ d3u598arehftfk.cloudfront.net CNAME .
 *.d3u598arehftfk.cloudfront.net CNAME .
 d3v3bqdndm4erx.cloudfront.net CNAME .
 *.d3v3bqdndm4erx.cloudfront.net CNAME .
+dabzkorak.in CNAME .
+*.dabzkorak.in CNAME .
 dadgah.org CNAME .
 *.dadgah.org CNAME .
 dads.wedobest.com.cn CNAME .
@@ -28804,6 +28820,8 @@ fluencypierre.com CNAME .
 *.fluencypierre.com CNAME .
 flyingsquirellsmooch.com CNAME .
 *.flyingsquirellsmooch.com CNAME .
+fmituzwu.de CNAME .
+*.fmituzwu.de CNAME .
 fnbauniukvi.com CNAME .
 *.fnbauniukvi.com CNAME .
 fnzocmpkp.com CNAME .
@@ -29376,6 +29394,8 @@ hpzplstvlj.com CNAME .
 *.hpzplstvlj.com CNAME .
 hqhxfrcxxky.com CNAME .
 *.hqhxfrcxxky.com CNAME .
+hqoobutlpmuai.com CNAME .
+*.hqoobutlpmuai.com CNAME .
 htlbid.com CNAME .
 *.htlbid.com CNAME .
 httpool.com CNAME .
@@ -29586,6 +29606,8 @@ infopicked.com CNAME .
 *.infopicked.com CNAME .
 information.com CNAME .
 *.information.com CNAME .
+infoxnet.org CNAME .
+*.infoxnet.org CNAME .
 ingameads.gameloft.com CNAME .
 *.ingameads.gameloft.com CNAME .
 inkfeedmausoleum.com CNAME .
@@ -29952,6 +29974,8 @@ korgiejoinyou.com CNAME .
 *.korgiejoinyou.com CNAME .
 kostprice.com CNAME .
 *.kostprice.com CNAME .
+kqulinyfwbkyef.com CNAME .
+*.kqulinyfwbkyef.com CNAME .
 kqzyfj.com CNAME .
 *.kqzyfj.com CNAME .
 krisydark.com CNAME .
@@ -30196,6 +30220,8 @@ lyssapebble.com CNAME .
 *.lyssapebble.com CNAME .
 lytics.io CNAME .
 *.lytics.io CNAME .
+lz.korunaunbrand.com CNAME .
+*.lz.korunaunbrand.com CNAME .
 lziawdwi.in CNAME .
 *.lziawdwi.in CNAME .
 lzjl.com CNAME .
@@ -31122,6 +31148,8 @@ onmanectrictor.com CNAME .
 *.onmanectrictor.com CNAME .
 onmawmojth.com CNAME .
 *.onmawmojth.com CNAME .
+onmgaqjtedci.in CNAME .
+*.onmgaqjtedci.in CNAME .
 onmobile.com CNAME .
 *.onmobile.com CNAME .
 onstunkyr.com CNAME .
@@ -31298,6 +31326,8 @@ palaceunlituntouched.com CNAME .
 *.palaceunlituntouched.com CNAME .
 palaroleg.guru CNAME .
 *.palaroleg.guru CNAME .
+palatablebunch.com CNAME .
+*.palatablebunch.com CNAME .
 paleleaf.com CNAME .
 *.paleleaf.com CNAME .
 pallet.fm CNAME .
@@ -31838,6 +31868,8 @@ pushqwer.com CNAME .
 *.pushqwer.com CNAME .
 pushsar.com CNAME .
 *.pushsar.com CNAME .
+pushub.net CNAME .
+*.pushub.net CNAME .
 pusishegre.com CNAME .
 *.pusishegre.com CNAME .
 puwpush.com CNAME .
@@ -33080,6 +33112,8 @@ tcads.net CNAME .
 *.tcads.net CNAME .
 tcugibodvow.in CNAME .
 *.tcugibodvow.in CNAME .
+td.antsyunboned.com CNAME .
+*.td.antsyunboned.com CNAME .
 tealeaf.com CNAME .
 *.tealeaf.com CNAME .
 tealium.com CNAME .
@@ -34120,6 +34154,8 @@ wuzbhjpvsf.com CNAME .
 *.wuzbhjpvsf.com CNAME .
 wvhba6470p.com CNAME .
 *.wvhba6470p.com CNAME .
+ww.ozotypealisp.com CNAME .
+*.ww.ozotypealisp.com CNAME .
 wwpvpbktgoets.space CNAME .
 *.wwpvpbktgoets.space CNAME .
 www-banner.chat.ru CNAME .
@@ -34904,8 +34940,6 @@ events.redditmedia.com CNAME .
 *.events.redditmedia.com CNAME .
 events.shoplytics.com CNAME .
 *.events.shoplytics.com CNAME .
-events.split.io CNAME .
-*.events.split.io CNAME .
 events.statsigapi.net CNAME .
 *.events.statsigapi.net CNAME .
 everestjs.net CNAME .

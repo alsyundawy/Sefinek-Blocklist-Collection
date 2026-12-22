@@ -6,12 +6,12 @@
 #     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 #
 # Title: HostsVN Malware Blocklist
-# Entries: 18,628 domains
+# Entries: 18,645 domains
 # Source: https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts | https://bigdargon.github.io/hostsVN/
 # License: Unknown, check the source
 # Format: 127.0.0.1 before each domain
 # Expires: 1 day
-# Last updated: December 6, 2026 at 10:13 PM UTC | 2026-12-06T22:13:50.421Z
+# Last updated: December 22, 2026 at 9:45 AM UTC | 2026-12-22T09:45:19.335Z
 #
 # This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 # Homepage: https://blocklist.sefinek.net
@@ -1448,6 +1448,7 @@
 127.0.0.1 m.anycast.adnxs.com
 127.0.0.1 mediation.adnxs.com
 127.0.0.1 mobile.anycast.adnxs.com
+127.0.0.1 msft-ssp.adnxs.com
 127.0.0.1 p.adnxs.com
 127.0.0.1 prebid.adnxs.com
 127.0.0.1 rb.adnxs.com
@@ -2063,20 +2064,9 @@
 127.0.0.1 tracker.fyber.com
 127.0.0.1 update.postimp-ofw.fyber.com
 127.0.0.1 video.fyber.com
-127.0.0.1 as.cdn5.onthe.io
 127.0.0.1 cdn.onthe.io
-127.0.0.1 cdn5.onthe.io
-127.0.0.1 do.onthe.io
-127.0.0.1 eu.cdn5.onthe.io
-127.0.0.1 fb.onthe.io
 127.0.0.1 i.onthe.io
-127.0.0.1 na.cdn5.onthe.io
-127.0.0.1 onthe.io
-127.0.0.1 ru.cdn5.onthe.io
-127.0.0.1 tapi.onthe.io
 127.0.0.1 tt.onthe.io
-127.0.0.1 ttt.onthe.io
-127.0.0.1 ws.onthe.io
 127.0.0.1 avd.innity.net
 127.0.0.1 cdn.innity.net
 127.0.0.1 cdn.media.innity.net
@@ -6466,12 +6456,16 @@
 127.0.0.1 bidvertiser.com
 127.0.0.1 secure.bidvertiser.com
 127.0.0.1 www.bidvertiser.com
+127.0.0.1 adexchange.connatix.com
+127.0.0.1 adserver.connatix.com
 127.0.0.1 assets.connatix.com
+127.0.0.1 cdm.connatix.com
 127.0.0.1 ck.connatix.com
 127.0.0.1 cks.connatix.com
 127.0.0.1 ins.connatix.com
 127.0.0.1 lit.connatix.com
 127.0.0.1 pl.connatix.com
+127.0.0.1 prebid-server.connatix.com
 127.0.0.1 16x9.myfastcdn.com
 127.0.0.1 1x1.myfastcdn.com
 127.0.0.1 3x2.myfastcdn.com
@@ -9638,6 +9632,8 @@
 127.0.0.1 cdn12359286.ahacdn.me
 127.0.0.1 cdn18685953.ahacdn.me
 127.0.0.1 cdn19641441.ahacdn.me
+127.0.0.1 cdn22904910.ahacdn.me
+127.0.0.1 cdn26121759.ahacdn.me
 127.0.0.1 cdn28786515.ahacdn.me
 127.0.0.1 cdn38871181.ahacdn.me
 127.0.0.1 cdn40657009.ahacdn.me
@@ -9645,8 +9641,10 @@
 127.0.0.1 cdn45602216.ahacdn.me
 127.0.0.1 cdn45892007.ahacdn.me
 127.0.0.1 cdn46501877.ahacdn.me
+127.0.0.1 cdn54405831.ahacdn.me
 127.0.0.1 cdn61962044.ahacdn.me
 127.0.0.1 cdn62004373.ahacdn.me
+127.0.0.1 cdn62542989.ahacdn.me
 127.0.0.1 cdn65182383.ahacdn.me
 127.0.0.1 cdn72891311.ahacdn.me
 127.0.0.1 cdn81910013.ahacdn.me
@@ -10694,10 +10692,12 @@
 127.0.0.1 deviatetracking.com
 127.0.0.1 v7.deviatetracking.com
 127.0.0.1 www.deviatetracking.com
-127.0.0.1 events.gfe.nvidia.com
 127.0.0.1 gx-target-experiments-frontend-api.gx.nvidia.com
 127.0.0.1 prod.otel.kaizen.nvidia.com
+127.0.0.1 events.gfe.nvidia.com
 127.0.0.1 telemetry.gfe.nvidia.com
+127.0.0.1 telemetry.data.nvidia.com
+127.0.0.1 events.telemetry.data.nvidia.com
 127.0.0.1 promo.psvgamestudio.com
 127.0.0.1 psvpromo.psvgamestudio.com
 127.0.0.1 trackdesk.com
@@ -11110,6 +11110,10 @@
 127.0.0.1 pbxai.com
 127.0.0.1 cdn.pbxai.com
 127.0.0.1 floor.pbxai.com
+127.0.0.1 events.split.io
+127.0.0.1 telemetry.split.io
+127.0.0.1 p7cloud.net
+127.0.0.1 silo66.p7cloud.net
 127.0.0.1 adtimaserver.vn
 127.0.0.1 api.adtimaserver.vn
 127.0.0.1 log.adtimaserver.vn
@@ -14055,6 +14059,7 @@
 127.0.0.1 bewilderedblade.com
 127.0.0.1 bfwzpynoz.com
 127.0.0.1 bg4nxu2u5t.com
+127.0.0.1 bgtwknxqlpp.com
 127.0.0.1 bharalhallahs.com
 127.0.0.1 bhcumsc.com
 127.0.0.1 bhjkpnfsgejvo.com
@@ -14173,6 +14178,7 @@
 127.0.0.1 bronzecedarleaf.com
 127.0.0.1 browsecoherentunrefined.com
 127.0.0.1 browser-update.org
+127.0.0.1 brtggxecmgxexa.com
 127.0.0.1 bruisebaseball.com
 127.0.0.1 brutishlylifevoicing.com
 127.0.0.1 brygella.com
@@ -14453,6 +14459,7 @@
 127.0.0.1 concert.io
 127.0.0.1 concertads-configs.vox-cdn.com
 127.0.0.1 config.safedk.com
+127.0.0.1 conjecturalair-shiponce.com
 127.0.0.1 conjunctionrepresentativepowerless.com
 127.0.0.1 connection1safety.com
 127.0.0.1 connextra.com
@@ -14621,6 +14628,7 @@
 127.0.0.1 d3rjndf2qggsna.cloudfront.net
 127.0.0.1 d3u598arehftfk.cloudfront.net
 127.0.0.1 d3v3bqdndm4erx.cloudfront.net
+127.0.0.1 dabzkorak.in
 127.0.0.1 dadgah.org
 127.0.0.1 dads.wedobest.com.cn
 127.0.0.1 dadsimz.com
@@ -14997,6 +15005,7 @@
 127.0.0.1 flowgo.com
 127.0.0.1 fluencypierre.com
 127.0.0.1 flyingsquirellsmooch.com
+127.0.0.1 fmituzwu.de
 127.0.0.1 fnbauniukvi.com
 127.0.0.1 fnzocmpkp.com
 127.0.0.1 fo.nattierfalsest.rest
@@ -15283,6 +15292,7 @@
 127.0.0.1 hppvkbfcuq.com
 127.0.0.1 hpzplstvlj.com
 127.0.0.1 hqhxfrcxxky.com
+127.0.0.1 hqoobutlpmuai.com
 127.0.0.1 htlbid.com
 127.0.0.1 httpool.com
 127.0.0.1 hue2n.com
@@ -15388,6 +15398,7 @@
 127.0.0.1 influencedsuited.com
 127.0.0.1 infopicked.com
 127.0.0.1 information.com
+127.0.0.1 infoxnet.org
 127.0.0.1 ingameads.gameloft.com
 127.0.0.1 inkfeedmausoleum.com
 127.0.0.1 inklinkor.com
@@ -15571,6 +15582,7 @@
 127.0.0.1 kontera.com
 127.0.0.1 korgiejoinyou.com
 127.0.0.1 kostprice.com
+127.0.0.1 kqulinyfwbkyef.com
 127.0.0.1 kqzyfj.com
 127.0.0.1 krisydark.com
 127.0.0.1 krjxhvyyzp.com
@@ -15693,6 +15705,7 @@
 127.0.0.1 lwxoothcoq.com
 127.0.0.1 lyssapebble.com
 127.0.0.1 lytics.io
+127.0.0.1 lz.korunaunbrand.com
 127.0.0.1 lziawdwi.in
 127.0.0.1 lzjl.com
 127.0.0.1 lzoazzruvkze.com
@@ -16156,6 +16169,7 @@
 127.0.0.1 onlinerewardcenter.com
 127.0.0.1 onmanectrictor.com
 127.0.0.1 onmawmojth.com
+127.0.0.1 onmgaqjtedci.in
 127.0.0.1 onmobile.com
 127.0.0.1 onstunkyr.com
 127.0.0.1 onwardperishvaluables.com
@@ -16244,6 +16258,7 @@
 127.0.0.1 pagiwp.com
 127.0.0.1 palaceunlituntouched.com
 127.0.0.1 palaroleg.guru
+127.0.0.1 palatablebunch.com
 127.0.0.1 paleleaf.com
 127.0.0.1 pallet.fm
 127.0.0.1 panclndhgcpktf.com
@@ -16514,6 +16529,7 @@
 127.0.0.1 pushpong.net
 127.0.0.1 pushqwer.com
 127.0.0.1 pushsar.com
+127.0.0.1 pushub.net
 127.0.0.1 pusishegre.com
 127.0.0.1 puwpush.com
 127.0.0.1 pvclouds.com
@@ -17135,6 +17151,7 @@
 127.0.0.1 tb.baimgfroggd.site
 127.0.0.1 tcads.net
 127.0.0.1 tcugibodvow.in
+127.0.0.1 td.antsyunboned.com
 127.0.0.1 tealeaf.com
 127.0.0.1 tealium.com
 127.0.0.1 tealiumiq.com
@@ -17655,6 +17672,7 @@
 127.0.0.1 wucdrynukof.in
 127.0.0.1 wuzbhjpvsf.com
 127.0.0.1 wvhba6470p.com
+127.0.0.1 ww.ozotypealisp.com
 127.0.0.1 wwpvpbktgoets.space
 127.0.0.1 www-banner.chat.ru
 127.0.0.1 www.520click.com
@@ -18114,7 +18132,6 @@
 127.0.0.1 events.ocdn.eu
 127.0.0.1 events.redditmedia.com
 127.0.0.1 events.shoplytics.com
-127.0.0.1 events.split.io
 127.0.0.1 events.statsigapi.net
 127.0.0.1 everestjs.net
 127.0.0.1 eviltracker.net
