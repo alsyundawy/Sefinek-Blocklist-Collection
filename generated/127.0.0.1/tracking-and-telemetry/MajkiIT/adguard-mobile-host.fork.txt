@@ -6,12 +6,12 @@
 #     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 #
 # Title: Polish AdGuard Mobile Host Filter
-# Entries: 911 domains
+# Entries: 929 domains
 # Source: https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/adguard_mobile_host.txt | https://www.certyficate.it/
 # License: https://creativecommons.org/licenses/by-nc-sa/4.0/
 # Format: 127.0.0.1 before each domain
 # Expires: 1 day
-# Last updated: December 25, 2026 at 6:08 PM UTC | 2026-12-25T18:08:13.249Z
+# Last updated: December 27, 2026 at 3:25 AM UTC | 2026-12-27T03:25:02.525Z
 #
 # This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 # Homepage: https://blocklist.sefinek.net
@@ -31,6 +31,7 @@
 127.0.0.1 abtest.mistat.xiaomi.com
 127.0.0.1 abtest.swrve.com
 127.0.0.1 acdn.newshuntads.com
+127.0.0.1 acobt.tech
 127.0.0.1 activity.browser.intl.miui.com
 127.0.0.1 ad-api.ehawk.com
 127.0.0.1 ad-api.maxnapps.com
@@ -40,6 +41,9 @@
 127.0.0.1 ad-creatives-public.commondatastorage.googleapis.com
 127.0.0.1 ad-ettoday.cdn.hinet.net
 127.0.0.1 ad-files.classting.com
+127.0.0.1 ad-host-backup-america.oss-us-west-1.aliyuncs.com
+127.0.0.1 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+127.0.0.1 ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
 127.0.0.1 ad-splash-tracking.hktvmall.com
 127.0.0.1 ad-splash.hktvmall.com
 127.0.0.1 ad-x.co.uk
@@ -395,6 +399,7 @@
 127.0.0.1 chartboost.com
 127.0.0.1 chartboosts.com
 127.0.0.1 chavoads.com
+127.0.0.1 cizaa.tech
 127.0.0.1 cl-ad.x-flow.app
 127.0.0.1 client.midosoo.com
 127.0.0.1 clk.taptica.com
@@ -402,6 +407,7 @@
 127.0.0.1 cls.vrvm.com
 127.0.0.1 cmshow.gtimg.cn
 127.0.0.1 common.duapps.com
+127.0.0.1 companinons.site
 127.0.0.1 comscore.com
 127.0.0.1 config.inmobi.com
 127.0.0.1 config.tremorhub.com
@@ -411,6 +417,7 @@
 127.0.0.1 contextualadv.com
 127.0.0.1 cp.pushwoosh.com
 127.0.0.1 cpactions.com
+127.0.0.1 cpmmax.site
 127.0.0.1 cpmstar.com
 127.0.0.1 crispadvertising.com
 127.0.0.1 criteo.com
@@ -426,6 +433,7 @@
 127.0.0.1 ctl.buyt.in
 127.0.0.1 ctv-ads.api.leiniao.com
 127.0.0.1 d.kugou.com
+127.0.0.1 d10sbd116h2zht.cloudfront.net
 127.0.0.1 d19xf4taj229i8.cloudfront.net
 127.0.0.1 d1tru86qrby720.cloudfront.net
 127.0.0.1 d239g0z67jcted.cloudfront.net
@@ -443,6 +451,7 @@
 127.0.0.1 datk.bridgeoos.com
 127.0.0.1 deapi.sooplive.com
 127.0.0.1 debojuagug1sf.cloudfront.net
+127.0.0.1 deepads.ru
 127.0.0.1 delivery-cdn-cf.adswizz.com
 127.0.0.1 dev.appboy.com
 127.0.0.1 displayio.cloud
@@ -511,6 +520,7 @@
 127.0.0.1 ha-api.pushwoosh.com
 127.0.0.1 hb.rayjump.com
 127.0.0.1 hellay.net
+127.0.0.1 hely.tech
 127.0.0.1 holder.com.ua
 127.0.0.1 hotapi-va.isnssdk.com
 127.0.0.1 houseads.ttpsdk.info
@@ -603,6 +613,7 @@
 127.0.0.1 mi.gdt.qq.com
 127.0.0.1 mimicromax.com
 127.0.0.1 mintegral.com
+127.0.0.1 miskyc.tech
 127.0.0.1 mixadvert.com
 127.0.0.1 mmp-api.itpub.cloud
 127.0.0.1 mmp001.scalemonk.com
@@ -677,6 +688,8 @@
 127.0.0.1 offerwall-adnative.com
 127.0.0.1 offerwall.yandex.net
 127.0.0.1 ogads-pa.clients6.google.com
+127.0.0.1 okvmm.tech
+127.0.0.1 onegg.site
 127.0.0.1 onlineapi.youappi.com
 127.0.0.1 ontontors.com
 127.0.0.1 open.e.kuaishou.cn
@@ -702,6 +715,7 @@
 127.0.0.1 partnerearning.com
 127.0.0.1 pasta.esfile.duapps.com
 127.0.0.1 pavirobe.run
+127.0.0.1 pckqac.tech
 127.0.0.1 perf-events.cloud.unity3d.com
 127.0.0.1 pflexads.com
 127.0.0.1 pgdt.gtimg.cn
@@ -785,6 +799,7 @@
 127.0.0.1 servedby.o2.co.uk
 127.0.0.1 serveraddr.service.kugou.com
 127.0.0.1 service-ad-image-ga.prd.pluto.tv
+127.0.0.1 service-ads-api.tver.jp
 127.0.0.1 sessionm.com
 127.0.0.1 setting.rayjump.com
 127.0.0.1 shareasale.com
@@ -823,6 +838,7 @@
 127.0.0.1 static.timetreeads.com
 127.0.0.1 staticcc.com
 127.0.0.1 stream.spongead.com
+127.0.0.1 successwe.site
 127.0.0.1 sumatoad.com
 127.0.0.1 supersonicads-a.akamaihd.net
 127.0.0.1 supersonicads.com
@@ -864,6 +880,7 @@
 127.0.0.1 tnc16-useast1a.isnssdk.com
 127.0.0.1 togothermany.com
 127.0.0.1 tonefuse.com
+127.0.0.1 topnotchs.tech
 127.0.0.1 toponadss.com
 127.0.0.1 tpbid.com
 127.0.0.1 tr.acobt.tech
@@ -873,6 +890,7 @@
 127.0.0.1 trafmag.com
 127.0.0.1 traktum.com
 127.0.0.1 trc.taboola.com
+127.0.0.1 trk.appleads.ru
 127.0.0.1 trk.glispa.com
 127.0.0.1 tubemogul.com
 127.0.0.1 turn.com

@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122518 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122703 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: Polish Easy Privacy Host Filter
-; Entries: 40,714 domains
+; Entries: 40,718 domains
 ; Source: https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/easy_privacy_host.txt | https://www.certyficate.it/
 ; License: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 25, 2026 at 6:08 PM UTC | 2026-12-25T18:08:10.271Z
+; Last updated: December 27, 2026 at 3:24 AM UTC | 2026-12-27T03:24:59.806Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -13468,6 +13468,8 @@ apssdctest.epoise.com CNAME .
 *.apssdctest.epoise.com CNAME .
 aptare.actonservice.com CNAME .
 *.aptare.actonservice.com CNAME .
+aptimesi.cmsfly.com CNAME .
+*.aptimesi.cmsfly.com CNAME .
 aptoide-mmp.aptoide.com CNAME .
 *.aptoide-mmp.aptoide.com CNAME .
 apwip-dev.actonservice.com CNAME .
@@ -48610,6 +48612,8 @@ phonetrack.hukumkaikka.in CNAME .
 *.phonetrack.hukumkaikka.in CNAME .
 photography.hursey.com CNAME .
 *.photography.hursey.com CNAME .
+photos.pixlee.co CNAME .
+*.photos.pixlee.co CNAME .
 phpmyadmin.toolmonger.net.jumia.co.tz CNAME .
 *.phpmyadmin.toolmonger.net.jumia.co.tz CNAME .
 phpstat.cntcm.com.cn CNAME .
@@ -48964,6 +48968,8 @@ pla.fwdcdn.com CNAME .
 *.pla.fwdcdn.com CNAME .
 pla.pearlinsurance.com CNAME .
 *.pla.pearlinsurance.com CNAME .
+pla.uqload.vc CNAME .
+*.pla.uqload.vc CNAME .
 pla.wigglepixel.nl CNAME .
 *.pla.wigglepixel.nl CNAME .
 plan.devbyexample.com CNAME .
@@ -63382,6 +63388,8 @@ sst.koelewijn.nl CNAME .
 *.sst.koelewijn.nl CNAME .
 sst.leroymerlin.pl CNAME .
 *.sst.leroymerlin.pl CNAME .
+sst.merchology.com CNAME .
+*.sst.merchology.com CNAME .
 sst.shopware.com CNAME .
 *.sst.shopware.com CNAME .
 sst.vrijopnaam.nl CNAME .

@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122518 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122703 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: Polish AdGuard Mobile Host Filter
-; Entries: 911 domains
+; Entries: 929 domains
 ; Source: https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/adguard_mobile_host.txt | https://www.certyficate.it/
 ; License: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 25, 2026 at 6:08 PM UTC | 2026-12-25T18:08:13.229Z
+; Last updated: December 27, 2026 at 3:25 AM UTC | 2026-12-27T03:25:02.505Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -48,6 +48,8 @@ abtest.swrve.com CNAME .
 *.abtest.swrve.com CNAME .
 acdn.newshuntads.com CNAME .
 *.acdn.newshuntads.com CNAME .
+acobt.tech CNAME .
+*.acobt.tech CNAME .
 activity.browser.intl.miui.com CNAME .
 *.activity.browser.intl.miui.com CNAME .
 ad-api.ehawk.com CNAME .
@@ -66,6 +68,12 @@ ad-ettoday.cdn.hinet.net CNAME .
 *.ad-ettoday.cdn.hinet.net CNAME .
 ad-files.classting.com CNAME .
 *.ad-files.classting.com CNAME .
+ad-host-backup-america.oss-us-west-1.aliyuncs.com CNAME .
+*.ad-host-backup-america.oss-us-west-1.aliyuncs.com CNAME .
+ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com CNAME .
+*.ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com CNAME .
+ad-host-backup-europe.oss-eu-central-1.aliyuncs.com CNAME .
+*.ad-host-backup-europe.oss-eu-central-1.aliyuncs.com CNAME .
 ad-splash-tracking.hktvmall.com CNAME .
 *.ad-splash-tracking.hktvmall.com CNAME .
 ad-splash.hktvmall.com CNAME .
@@ -776,6 +784,8 @@ chartboosts.com CNAME .
 *.chartboosts.com CNAME .
 chavoads.com CNAME .
 *.chavoads.com CNAME .
+cizaa.tech CNAME .
+*.cizaa.tech CNAME .
 cl-ad.x-flow.app CNAME .
 *.cl-ad.x-flow.app CNAME .
 client.midosoo.com CNAME .
@@ -790,6 +800,8 @@ cmshow.gtimg.cn CNAME .
 *.cmshow.gtimg.cn CNAME .
 common.duapps.com CNAME .
 *.common.duapps.com CNAME .
+companinons.site CNAME .
+*.companinons.site CNAME .
 comscore.com CNAME .
 *.comscore.com CNAME .
 config.inmobi.com CNAME .
@@ -808,6 +820,8 @@ cp.pushwoosh.com CNAME .
 *.cp.pushwoosh.com CNAME .
 cpactions.com CNAME .
 *.cpactions.com CNAME .
+cpmmax.site CNAME .
+*.cpmmax.site CNAME .
 cpmstar.com CNAME .
 *.cpmstar.com CNAME .
 crispadvertising.com CNAME .
@@ -838,6 +852,8 @@ ctv-ads.api.leiniao.com CNAME .
 *.ctv-ads.api.leiniao.com CNAME .
 d.kugou.com CNAME .
 *.d.kugou.com CNAME .
+d10sbd116h2zht.cloudfront.net CNAME .
+*.d10sbd116h2zht.cloudfront.net CNAME .
 d19xf4taj229i8.cloudfront.net CNAME .
 *.d19xf4taj229i8.cloudfront.net CNAME .
 d1tru86qrby720.cloudfront.net CNAME .
@@ -872,6 +888,8 @@ deapi.sooplive.com CNAME .
 *.deapi.sooplive.com CNAME .
 debojuagug1sf.cloudfront.net CNAME .
 *.debojuagug1sf.cloudfront.net CNAME .
+deepads.ru CNAME .
+*.deepads.ru CNAME .
 delivery-cdn-cf.adswizz.com CNAME .
 *.delivery-cdn-cf.adswizz.com CNAME .
 dev.appboy.com CNAME .
@@ -1008,6 +1026,8 @@ hb.rayjump.com CNAME .
 *.hb.rayjump.com CNAME .
 hellay.net CNAME .
 *.hellay.net CNAME .
+hely.tech CNAME .
+*.hely.tech CNAME .
 holder.com.ua CNAME .
 *.holder.com.ua CNAME .
 hotapi-va.isnssdk.com CNAME .
@@ -1192,6 +1212,8 @@ mimicromax.com CNAME .
 *.mimicromax.com CNAME .
 mintegral.com CNAME .
 *.mintegral.com CNAME .
+miskyc.tech CNAME .
+*.miskyc.tech CNAME .
 mixadvert.com CNAME .
 *.mixadvert.com CNAME .
 mmp-api.itpub.cloud CNAME .
@@ -1340,6 +1362,10 @@ offerwall.yandex.net CNAME .
 *.offerwall.yandex.net CNAME .
 ogads-pa.clients6.google.com CNAME .
 *.ogads-pa.clients6.google.com CNAME .
+okvmm.tech CNAME .
+*.okvmm.tech CNAME .
+onegg.site CNAME .
+*.onegg.site CNAME .
 onlineapi.youappi.com CNAME .
 *.onlineapi.youappi.com CNAME .
 ontontors.com CNAME .
@@ -1390,6 +1416,8 @@ pasta.esfile.duapps.com CNAME .
 *.pasta.esfile.duapps.com CNAME .
 pavirobe.run CNAME .
 *.pavirobe.run CNAME .
+pckqac.tech CNAME .
+*.pckqac.tech CNAME .
 perf-events.cloud.unity3d.com CNAME .
 *.perf-events.cloud.unity3d.com CNAME .
 pflexads.com CNAME .
@@ -1556,6 +1584,8 @@ serveraddr.service.kugou.com CNAME .
 *.serveraddr.service.kugou.com CNAME .
 service-ad-image-ga.prd.pluto.tv CNAME .
 *.service-ad-image-ga.prd.pluto.tv CNAME .
+service-ads-api.tver.jp CNAME .
+*.service-ads-api.tver.jp CNAME .
 sessionm.com CNAME .
 *.sessionm.com CNAME .
 setting.rayjump.com CNAME .
@@ -1632,6 +1662,8 @@ staticcc.com CNAME .
 *.staticcc.com CNAME .
 stream.spongead.com CNAME .
 *.stream.spongead.com CNAME .
+successwe.site CNAME .
+*.successwe.site CNAME .
 sumatoad.com CNAME .
 *.sumatoad.com CNAME .
 supersonicads-a.akamaihd.net CNAME .
@@ -1714,6 +1746,8 @@ togothermany.com CNAME .
 *.togothermany.com CNAME .
 tonefuse.com CNAME .
 *.tonefuse.com CNAME .
+topnotchs.tech CNAME .
+*.topnotchs.tech CNAME .
 toponadss.com CNAME .
 *.toponadss.com CNAME .
 tpbid.com CNAME .
@@ -1732,6 +1766,8 @@ traktum.com CNAME .
 *.traktum.com CNAME .
 trc.taboola.com CNAME .
 *.trc.taboola.com CNAME .
+trk.appleads.ru CNAME .
+*.trk.appleads.ru CNAME .
 trk.glispa.com CNAME .
 *.trk.glispa.com CNAME .
 tubemogul.com CNAME .
