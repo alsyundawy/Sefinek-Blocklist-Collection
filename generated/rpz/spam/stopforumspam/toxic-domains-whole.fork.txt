@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122800 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122821 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: StopForumSpam Toxic Domains
-; Entries: 87,767 domains
+; Entries: 87,769 domains
 ; Source: https://www.stopforumspam.com/downloads/toxic_domains_whole.txt
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 28, 2026 at 12:28 AM UTC | 2026-12-28T00:28:42.740Z
+; Last updated: December 28, 2026 at 9:53 PM UTC | 2026-12-28T21:53:04.162Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -22748,6 +22748,8 @@ avto-dublikat.ru CNAME .
 *.avto-dublikat.ru CNAME .
 avtodublikat.ru CNAME .
 *.avtodublikat.ru CNAME .
+avtol.fly CNAME .
+*.avtol.fly CNAME .
 avtolev.com CNAME .
 *.avtolev.com CNAME .
 avtoliverf.ru CNAME .
@@ -72968,6 +72970,8 @@ haphazardwinding.ru CNAME .
 *.haphazardwinding.ru CNAME .
 hapied.com CNAME .
 *.hapied.com CNAME .
+hapii.hiikichu.shop CNAME .
+*.hapii.hiikichu.shop CNAME .
 hapincy.com CNAME .
 *.hapincy.com CNAME .
 happedmail.com CNAME .
