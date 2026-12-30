@@ -6,12 +6,12 @@
 #     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 #
 # Title: Polish AdGuard Mobile Host Filter
-# Entries: 929 domains
+# Entries: 934 domains
 # Source: https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/adguard_mobile_host.txt | https://www.certyficate.it/
 # License: https://creativecommons.org/licenses/by-nc-sa/4.0/
 # Format: Dnsmasq
 # Expires: 1 day
-# Last updated: December 27, 2026 at 3:25 AM UTC | 2026-12-27T03:25:02.522Z
+# Last updated: December 30, 2026 at 4:08 AM UTC | 2026-12-30T04:08:59.522Z
 #
 # This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 # Homepage: https://blocklist.sefinek.net
@@ -244,6 +244,7 @@ server=/adx-open-service.youku.com/
 server=/adx-os.bridgeoos.com/
 server=/adx-sg-req.bridgeoos.com/
 server=/adx-tk.rayjump.com/
+server=/adx.frumdle.com/
 server=/adxcorp.kr/
 server=/adz.mobi/
 server=/adzerk.net/
@@ -775,6 +776,7 @@ server=/rqmob.com/
 server=/rtapi.abbi.io/
 server=/rtb.appbid.com/
 server=/rtb.nefta.app/
+server=/rtbai.com/
 server=/rtblab.net/
 server=/rugfrfji.win/
 server=/s-adx.op-mobile.opera.com/
@@ -826,6 +828,8 @@ server=/sscefsol.com/
 server=/ssp-ad.momento.dev/
 server=/ssp.mediation.trnox.com/
 server=/ssp.otm-r.com/
+server=/ssp.taxsdk.com/
+server=/ssp.taxsdkgo.com/
 server=/sspapi-prd.samsungrs.com/
 server=/startappservice.com/
 server=/startup-mobile.ap.yandex-net.ru/
@@ -857,6 +861,7 @@ server=/tapsell.ir/
 server=/tapsense.com/
 server=/tapulsads.ru/
 server=/targetspot.com/
+server=/taxssp.com/
 server=/tbiwtech.com/
 server=/tc.qzwxrtyk.com/
 server=/tccbanner.com/

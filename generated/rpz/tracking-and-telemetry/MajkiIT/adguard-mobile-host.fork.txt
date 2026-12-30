@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122703 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026123004 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: Polish AdGuard Mobile Host Filter
-; Entries: 929 domains
+; Entries: 934 domains
 ; Source: https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/adguard_mobile_host.txt | https://www.certyficate.it/
 ; License: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 27, 2026 at 3:25 AM UTC | 2026-12-27T03:25:02.505Z
+; Last updated: December 30, 2026 at 4:08 AM UTC | 2026-12-30T04:08:59.514Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -474,6 +474,8 @@ adx-sg-req.bridgeoos.com CNAME .
 *.adx-sg-req.bridgeoos.com CNAME .
 adx-tk.rayjump.com CNAME .
 *.adx-tk.rayjump.com CNAME .
+adx.frumdle.com CNAME .
+*.adx.frumdle.com CNAME .
 adxcorp.kr CNAME .
 *.adxcorp.kr CNAME .
 adz.mobi CNAME .
@@ -1536,6 +1538,8 @@ rtb.appbid.com CNAME .
 *.rtb.appbid.com CNAME .
 rtb.nefta.app CNAME .
 *.rtb.nefta.app CNAME .
+rtbai.com CNAME .
+*.rtbai.com CNAME .
 rtblab.net CNAME .
 *.rtblab.net CNAME .
 rugfrfji.win CNAME .
@@ -1638,6 +1642,10 @@ ssp.mediation.trnox.com CNAME .
 *.ssp.mediation.trnox.com CNAME .
 ssp.otm-r.com CNAME .
 *.ssp.otm-r.com CNAME .
+ssp.taxsdk.com CNAME .
+*.ssp.taxsdk.com CNAME .
+ssp.taxsdkgo.com CNAME .
+*.ssp.taxsdkgo.com CNAME .
 sspapi-prd.samsungrs.com CNAME .
 *.sspapi-prd.samsungrs.com CNAME .
 startappservice.com CNAME .
@@ -1700,6 +1708,8 @@ tapulsads.ru CNAME .
 *.tapulsads.ru CNAME .
 targetspot.com CNAME .
 *.targetspot.com CNAME .
+taxssp.com CNAME .
+*.taxssp.com CNAME .
 tbiwtech.com CNAME .
 *.tbiwtech.com CNAME .
 tc.qzwxrtyk.com CNAME .
